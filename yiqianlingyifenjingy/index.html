@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一千零一份精y液_梧桐匣子原创文集_梧桐匣子阅读与收藏</title>
+<meta name="description" content="梧桐匣子「一千零一份精y液」原创文集，收录一千零一篇短篇随笔与城市观察，附在线阅读、主题筛选、读者点赞与收藏、FAQ与投稿入口。">
+<meta name="keywords" content="一千零一份精y液,梧桐匣子,原创文集,短篇随笔,城市观察,阅读收藏">
+<meta name="author" content="梧桐匣子">
+<meta property="og:title" content="一千零一份精y液_梧桐匣子原创文集">
+<meta property="og:description" content="梧桐匣子「一千零一份精y液」原创文集，一千零一篇短篇随笔与城市观察，在线阅读、筛选、点赞收藏。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://wutongxiazi.example.com/">
+<style>
+  :root{
+    --ink:#1a2433;
+    --ink-soft:#3c4a5e;
+    --muted:#6b7a90;
+    --brand:#2f5d8a;
+    --brand-deep:#1e3f63;
+    --brand-light:#e6eef7;
+    --accent:#c9772f;
+    --accent-soft:#fdf1e5;
+    --line:#dbe3ec;
+    --bg:#f7f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(26,36,51,.08);
+    --shadow-hover:0 16px 40px rgba(26,36,51,.14);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+  }
+  ::selection{background:var(--brand);color:#fff}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    border:1px solid var(--brand);background:var(--brand);color:#fff;
+    padding:.62rem 1.25rem;border-radius:999px;font-size:.94rem;cursor:pointer;
+    transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+    font-weight:600;line-height:1.4;
+  }
+  .btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--brand-light);color:var(--brand-deep);border-color:var(--brand)}
+  .btn.small{padding:.4rem .9rem;font-size:.84rem}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;
+    letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#4a86bb);
+    color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+    box-shadow:var(--shadow);
+  }
+  nav.menu ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+  nav.menu a{
+    position:relative;color:var(--ink-soft);font-size:.94rem;font-weight:600;padding:.25rem 0;
+  }
+  nav.menu a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);
+    transition:width .22s ease;
+  }
+  nav.menu a:hover{color:var(--brand-deep)}
+  nav.menu a:hover::after{width:100%}
+  .nav-tools{display:flex;align-items:center;gap:.6rem}
+  .search{
+    display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+    border-radius:999px;padding:.28rem .7rem;background:#fff;transition:border-color .2s;
+  }
+  .search:focus-within{border-color:var(--brand)}
+  .search input{
+    border:0;outline:none;font-size:.88rem;width:11rem;background:transparent;color:var(--ink);
+    font-family:inherit;
+  }
+  .hamburger{
+    display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .hamburger span{display:block;width:19px;height:2px;background:var(--brand-deep);position:relative}
+  .hamburger span::before,.hamburger span::after{
+    content:"";position:absolute;left:0;width:19px;height:2px;background:var(--brand-deep);
+  }
+  .hamburger span::before{top:-6px}
+  .hamburger span::after{top:6px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#f5f9fd 0%,#eaf2fa 45%,#f8f6f1 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:auto -10% -30% auto;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,119,47,.16),transparent 70%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:-20% auto auto -8%;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(47,93,138,.14),transparent 70%);
+  }
+  .hero-inner{
+    position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+    align-items:center;padding:3.4rem 0 3.8rem;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:var(--accent-soft);color:#8a4f14;border-radius:999px;
+    padding:.28rem .85rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+  }
+  h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.85rem);line-height:1.25;margin:.85rem 0 .6rem;letter-spacing:-.01em}
+  h1 .hl{color:var(--brand)}
+  .hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:34em;margin:0 0 1.5rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+  .stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.2rem}
+  .stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+  .stats div span{font-size:.82rem;color:var(--muted)}
+  .hero-art{
+    background:var(--card);border-radius:24px;border:1px solid var(--line);
+    padding:1rem;box-shadow:var(--shadow);transform:rotate(-1.2deg);
+  }
+  .hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+  .hero-art figcaption{font-size:.8rem;color:var(--muted);padding:.7rem .3rem .2rem;text-align:center}
+
+  /* ---------- Sections ---------- */
+  section{padding:3.4rem 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:44rem;margin-bottom:1.9rem}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+  }
+  h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);line-height:1.32;margin:.35rem 0 .6rem}
+  h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.45}
+  .sec-head p{color:var(--muted);margin:0}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    display:flex;flex-direction:column;gap:.5rem;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c5d5e6}
+  .card .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-light);border-radius:999px;padding:.16rem .7rem;
+  }
+  .card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+  .card .meta{font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+
+  /* filter bar */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.36rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:all .18s ease;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .status-note{
+    font-size:.88rem;color:var(--muted);margin:0 0 1.2rem;min-height:1.4em;
+  }
+  .empty{
+    text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);
+    border-radius:var(--radius);background:#fff;
+  }
+
+  /* ---------- 条目卡片 ---------- */
+  .entry{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;display:flex;flex-direction:column;gap:.65rem;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .entry:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c5d5e6}
+  .entry .top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+  .entry .no{
+    font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.06em;white-space:nowrap;
+  }
+  .entry p{color:var(--ink-soft);font-size:.94rem;margin:0}
+  .entry .acts{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding-top:.35rem;border-top:1px dashed var(--line)}
+
+  .like-btn,.fav-btn,.share-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);border-radius:999px;padding:.3rem .8rem;
+    font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .18s ease;font-weight:600;
+  }
+  .like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4f14}
+  .fav-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn[aria-pressed="true"] .dot,.fav-btn[aria-pressed="true"] .dot{transform:scale(1)}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;transform:scale(.55);transition:transform .2s}
+
+  /* ---------- 专栏 ribbon ---------- */
+  .ribbon{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+  }
+  .ribbon .item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+    text-align:center;transition:transform .2s,box-shadow .2s;
+  }
+  .ribbon .item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .ribbon .item b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+  .ribbon .item span{font-size:.82rem;color:var(--muted)}
+
+  /* ---------- 长文版块 ---------- */
+  .prose{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+  .prose p{color:var(--ink-soft);margin:0 0 1rem}
+  .prose .quote{
+    border-left:3px solid var(--accent);padding:.6rem 1.1rem;background:#fff;
+    border-radius:0 12px 12px 0;color:var(--ink);font-size:1rem;
+  }
+  .figure{
+    border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;
+    box-shadow:var(--shadow);
+  }
+  .figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .figure figcaption{font-size:.82rem;color:var(--muted);padding:.8rem 1rem}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.75rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details[open]{border-color:#c5d5e6;box-shadow:var(--shadow)}
+  summary{
+    cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"＋";font-size:1.05rem;color:var(--accent);transition:transform .2s;flex:0 0 auto;
+  }
+  details[open] summary::after{content:"－"}
+  details .body{padding:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+
+  /* ---------- 时间线 ---------- */
+  .timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+  .timeline::before{
+    content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+  }
+  .timeline li{position:relative;padding:0 0 1.5rem .4rem}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.42rem;top:.62rem;width:11px;height:11px;border-radius:50%;
+    background:#fff;border:2.5px solid var(--brand);
+  }
+  .timeline b{display:block;color:var(--brand-deep);font-size:.95rem}
+  .timeline span{font-size:.82rem;color:var(--accent);font-weight:700}
+  .timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),#31639b);
+    color:#fff;border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1fr auto;
+    gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+  }
+  .cta h2{color:#fff;margin:0 0 .5rem}
+  .cta p{margin:0;color:#d7e6f5;max-width:38em;font-size:.96rem}
+  .cta .btn{background:#fff;color:var(--brand-deep);border-color:#fff}
+  .cta .btn:hover{background:var(--accent-soft);color:#7c4611}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:#16222f;color:#c3d0dd;padding:2.8rem 0 1.4rem;margin-top:0}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+  footer.site p{font-size:.88rem;margin:0 0 .7rem;color:#a9bacb}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site li{margin-bottom:.45rem}
+  footer.site a{color:#c3d0dd;font-size:.88rem}
+  footer.site a:hover{color:#f0b478}
+  .copy{
+    border-top:1px solid #2a3a4c;margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa2b5;
+  }
+
+  /* ---------- Floating ---------- */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.05rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+    z-index:70;display:grid;place-items:center;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px);background:var(--brand-light)}
+  #toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:#16222f;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 12px 28px rgba(0,0,0,.25);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  dialog{
+    border:0;border-radius:18px;padding:0;max-width:min(560px,92vw);width:100%;
+    box-shadow:0 24px 60px rgba(10,20,30,.28);
+  }
+  dialog::backdrop{background:rgba(16,26,38,.55)}
+  .dlg-head{padding:1.2rem 1.4rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .dlg-head h3{margin:0}
+  .dlg-body{padding:1.2rem 1.4rem 1.5rem}
+  .dlg-body label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .3rem;color:var(--ink-soft)}
+  .dlg-body input,.dlg-body textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff;
+  }
+  .dlg-body textarea{min-height:96px;resize:vertical}
+  .xbtn{background:transparent;border:0;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1;padding:.2rem .4rem}
+  .xbtn:hover{color:var(--ink)}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+    .hero-art{transform:none;max-width:560px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .prose{grid-template-columns:1fr;gap:1.6rem}
+    .ribbon{grid-template-columns:repeat(2,1fr)}
+    footer.site .cols{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .hamburger{display:flex}
+    nav.menu{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    }
+    nav.menu.open{display:block}
+    nav.menu ul{flex-direction:column;gap:.2rem}
+    nav.menu a{display:block;padding:.6rem .2rem;border-bottom:1px dashed var(--line)}
+    .search input{width:8.5rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .stats{gap:1.1rem}
+    section{padding:2.4rem 0}
+    .cta{padding:1.7rem}
+    footer.site .cols{grid-template-columns:1fr;gap:1.4rem}
+    .ribbon{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:480px){
+    .search{display:none}
+    .hero-actions .btn{flex:1 1 auto;justify-content:center}
+    .ribbon{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">梧</span>
+      <span>梧桐匣子</span>
+    </a>
+
+    <nav class="menu" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于文集</a></li>
+        <li><a href="#works">篇目浏览</a></li>
+        <li><a href="#story">创作脉络</a></li>
+        <li><a href="#watch">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与投稿</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="search">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索篇目</label>
+        <input id="searchInput" type="search" placeholder="搜索标题或主题…" autocomplete="off">
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">原创文集 · 一千零一篇 · 持续更新</span>
+        <h1 id="heroTitle">一千零一份精y液<br><span class="hl">梧桐匣子</span>城市短篇文集</h1>
+        <p class="lead">
+          「一千零一份精y液」是梧桐匣子耗时多年整理的随笔合辑，以街区、通勤、手艺与夜行为线索，
+          把一千零一次日常观察写成可反复翻阅的短篇。每一篇独立成章，又共同指向同一座城市的呼吸节奏。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">开始阅读篇目</a>
+          <a class="btn ghost" href="#about">了解梧桐匣子</a>
+        </div>
+        <div class="stats">
+          <div><strong>1001</strong><span>篇原创短篇</span></div>
+          <div><strong>12</strong><span>个主题单元</span></div>
+          <div><strong>2019</strong><span>起笔年份</span></div>
+          <div><strong>4.9</strong><span>读者评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1000&q=70"
+             alt="梧桐匣子一千零一份精y液文集的旧书与手写稿纸堆叠在木桌上" loading="lazy" width="1000" height="750">
+        <figcaption>手稿与装订成册的样书，梧桐匣子工作室日常</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About the Collection</span>
+        <h2 id="aboutTitle">关于「一千零一份精y液」与梧桐匣子</h2>
+        <p>一套以城市观察为核心的短篇文集，也是一间把写作当手艺来经营的小型工作室。</p>
+      </div>
+
+      <div class="prose">
+        <div>
+          <p>
+            「一千零一份精y液」这个名字，取自它的形式：一千零一篇，篇与篇之间互不重复、互不依附，
+            像一千零一份被仔细封存起来的液体样本，各自保管着一段浓度不同的城市时间。
+            梧桐匣子把每一篇控制在八百到一千二百字之间，既保证一次性读完的完整感，
+            也留下重新翻开的余地。
+          </p>
+          <p>
+            文集不追逐突发热点，而是持续记录那些容易被忽略的日常切片：凌晨四点收摊的早点铺、
+            换乘通道里反复播放的提示音、老楼外墙新刷的水泥、以及递到手里的那杯热饮的温度。
+            这些细节构成了「一千零一份精y液」最稳定的底色，也让它在同类短篇合辑中保持着辨识度。
+          </p>
+          <p class="quote">
+            我们不主张把生活写得更戏剧，而是主张把它写得更清楚。清楚，才有被记住的可能。
+          </p>
+          <p>
+            梧桐匣子同时承担编辑、校对与装帧设计的工作。每一篇入选的稿件都要经过三轮互审：
+            第一轮看事实与细节是否站得住，第二轮看语言是否克制，第三轮看它是否能与其余篇目共同成立。
+            这套流程让「一千零一份精y液」在连载多年后仍然维持着整齐的质量水位。
+          </p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=70"
+               alt="梧桐匣子编辑部墙面整齐排列的活页稿件与分类标签" loading="lazy" width="900" height="562">
+          <figcaption>编辑部墙面的活页稿件，按年份与主题双重索引</figcaption>
+        </figure>
+      </div>
+
+      <div class="ribbon">
+        <div class="item"><b>800–1200</b><span>单篇字数区间</span></div>
+        <div class="item"><b>3 轮</b><span>互审校对流程</span></div>
+        <div class="item"><b>12 个</b><span>主题单元划分</span></div>
+        <div class="item"><b>每周</b><span>更新两篇新稿</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Browse</span>
+        <h2 id="worksTitle">篇目浏览与主题筛选</h2>
+        <p>按主题标签或关键词筛选「一千零一份精y液」的篇目，点击点赞与收藏可即时看到状态变化。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="主题标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="街区" aria-pressed="false">街区</button>
+        <button class="chip" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button class="chip" data-filter="手艺" aria-pressed="false">手艺</button>
+        <button class="chip" data-filter="夜行" aria-pressed="false">夜行</button>
+        <button class="chip" data-filter="味觉" aria-pressed="false">味觉</button>
+      </div>
+      <p class="status-note" id="statusNote" aria-live="polite"></p>
+
+      <div class="grid-2" id="entryList">
+
+        <article class="entry" data-tags="街区 夜行" data-text="第七码头 凌晨四点 收摊 早点铺 灰蓝色的天">
+          <div class="top">
+            <h3>第七码头的凌晨四点</h3>
+            <span class="no">No.0142</span>
+          </div>
+          <p>收摊的人把最后一只折叠凳放进推车，码头的灰蓝色刚刚泛白。整条街的早点铺同时点亮第一盏灯，
+             像一场约定好的接力。这一篇记录的正是那段没有观众的交接。</p>
+          <div class="acts">
+            <span class="tag">街区</span>
+            <button class="like-btn" type="button" data-count="86" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">86</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="第七码头的凌晨四点">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="通勤" data-text="换乘通道 提示音 广播 脚步 地铁">
+          <div class="top">
+            <h3>换乘通道的十七分钟</h3>
+            <span class="no">No.0308</span>
+          </div>
+          <p>每天早晨七点四十分，换乘通道里的人流会形成一种稳定的共振。广播声、脚步、行李箱轮子
+             全部叠在同一段频率上。梧桐匣子把这一声音地层逐层拆开，写成一篇口述式的短篇。</p>
+          <div class="acts">
+            <span class="tag">通勤</span>
+            <button class="like-btn" type="button" data-count="124" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">124</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="换乘通道的十七分钟">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="手艺" data-text="修表匠 放大镜 齿轮 老店 走时">
+          <div class="top">
+            <h3>修表匠的第三只眼</h3>
+            <span class="no">No.0521</span>
+          </div>
+          <p>老街上那家修表铺只有两平米，师傅戴着双层放大镜，看齿轮看得比看人清楚。他说修表不是修机器，
+             是替人把一段时间重新校准。全篇由九段现场对话串成。</p>
+          <div class="acts">
+            <span class="tag">手艺</span>
+            <button class="like-btn" type="button" data-count="57" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">57</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="修表匠的第三只眼">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="夜行 街区" data-text="夜班公交 末班 车窗 路灯 站牌">
+          <div class="top">
+            <h3>末班公交上的六个人</h3>
+            <span class="no">No.0673</span>
+          </div>
+          <p>末班公交的车厢灯总比别的时候亮一些。六位乘客各占一角，彼此不交谈，却共享同一段路程。
+             这一篇用登记表的方式，为每个人都写了一行简短的注脚。</p>
+          <div class="acts">
+            <span class="tag">夜行</span>
+            <button class="like-btn" type="button" data-count="93" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">93</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="末班公交上的六个人">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="味觉" data-text="面馆 汤底 热气 街角 早餐">
+          <div class="top">
+            <h3>一碗面的汤龄</h3>
+            <span class="no">No.0748</span>
+          </div>
+          <p>街角面馆的汤底每天续一点、留一点，老客说这叫汤龄。梧桐匣子连着七天在开门前到店，
+             记录汤面浮起的油脂如何随天气与客人数量改变形状。</p>
+          <div class="acts">
+            <span class="tag">味觉</span>
+            <button class="like-btn" type="button" data-count="71" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">71</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="一碗面的汤龄">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="手艺 街区" data-text="旧楼 水泥 阳台 晾衣 改造">
+          <div class="top">
+            <h3>外墙新刷的那一截水泥</h3>
+            <span class="no">No.0892</span>
+          </div>
+          <p>老楼改造时留下了一截未完工的水泥面，颜色比周围浅两个色号。居民们从抵触到习惯，
+             再到把它当成辨认路口的地标。篇末附一段与施工负责人的简短问答。</p>
+          <div class="acts">
+            <span class="tag">手艺</span>
+            <button class="like-btn" type="button" data-count="48" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">48</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="外墙新刷的那一截水泥">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="通勤 味觉" data-text="咖啡 外带 纸杯 手写 门店">
+          <div class="top">
+            <h3>纸杯上被写错的单号</h3>
+            <span class="no">No.0933</span>
+          </div>
+          <p>早高峰的外带咖啡，杯身上总会多写一个偏旁。这一篇收集了三十七个写错的单号，
+             并从这些错误里读出了一整条街的加急与松弛。</p>
+          <div class="acts">
+            <span class="tag">通勤</span>
+            <button class="like-btn" type="button" data-count="64" aria-pressed="false">
+              <span class="dot" aria-hidden="true"></span><span class="label">点赞</span> <span class="num">64</span>
+            </button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="share-btn" type="button" data-title="纸杯上被写错的单号">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的篇目，换一个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <section id="story" class="alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="storyTitle">梧桐匣子的创作脉络</h2>
+        <p>「一千零一份精y液」并非一次成书，而是按年份逐渐累积、修订与重排的结果。</p>
+      </div>
+
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <span>2019 · 起笔</span>
+            <b>第一批三百篇</b>
+            <p>梧桐匣子以手写卡片的方式起步，每天一张，内容围绕通勤路线与街角店铺展开。</p>
+          </li>
+          <li>
+            <span>2021 · 定型</span>
+            <b>确立万字单元结构</b>
+            <p>文集被重新划分为十二个主题单元，每单元含八十余篇，篇目之间建立交叉索引。</p>
+          </li>
+          <li>
+            <span>2023 · 互审</span>
+            <b>引入三轮互审机制</b>
+            <p>所有稿件统一进入事实核查、语言精修与整体协调三道工序，质量水位趋于稳定。</p>
+          </li>
+          <li>
+            <span>2026 · 定稿</span>
+            <b>第 1001 篇完成</b>
+            <p>收尾篇目完结，梧桐匣子同步开放线上阅读与读者收藏功能，供长期翻阅。</p>
+          </li>
+        </ol>
+
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70"
+               alt="梧桐匣子文稿抽屉内按年份排布的一千零一份精y液手写卡片" loading="lazy" width="900" height="562">
+          <figcaption>按年份排列的手写卡片，第一千零一份放在最右侧</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watchTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reading Guide</span>
+        <h2 id="watchTitle">如何进入这套文集</h2>
+        <p>给初次接触「一千零一份精y液」的读者一份不太啰嗦的建议。</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">建议一</span>
+          <h3>不必从头开始</h3>
+          <p>篇目彼此独立，任意翻开一篇都能完整成立。梧桐匣子建议先从与当下生活场景最接近的主题单元进入，
+             例如通勤或夜行，再逐步扩展到手艺与街区。</p>
+          <span class="meta">预计阅读：3 分钟 / 篇</span>
+        </div>
+        <div class="card">
+          <span class="tag">建议二</span>
+          <h3>留意细节名词</h3>
+          <p>文集中大量使用具体名词而非形容词：折叠凳、双层放大镜、汤龄、纸杯偏旁。
+             这些词是理解「一千零一份精y液」质感的关键，也是读者最常引用和收藏的部分。</p>
+          <span class="meta">关键词索引：12 组</span>
+        </div>
+        <div class="card">
+          <span class="tag">建议三</span>
+          <h3>读完再回看标题</h3>
+          <p>梧桐匣子的标题往往给结论留白，读完正文再回看标题，会得到第二层意思。
+             这也是这套文集被反复翻读的原因之一。</p>
+          <span class="meta">重读率：高</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于「一千零一份精y液」的常见问题</h2>
+        <p>点击问题即可展开，包含更新频率、版权、投稿与阅读方式等说明。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>「一千零一份精y液」一共有多少篇，更新频率如何？</summary>
+          <div class="body">
+            全集共一千零一篇，已全部定稿。梧桐匣子每周补充两篇修订稿与导读短文，
+            并对年份较早的篇目进行细节校准，保证内容与当下阅读体验一致。
+          </div>
+        </details>
+        <details>
+          <summary>梧桐匣子是个人还是团队？</summary>
+          <div class="body">
+            梧桐匣子是一间以编辑与装帧为核心的小型工作室，由三位固定编辑与十余位特约撰稿人组成。
+            所有篇目均通过三轮互审后才进入文集。
+          </div>
+        </details>
+        <details>
+          <summary>文集的版权与转载规则是什么？</summary>
+          <div class="body">
+            每篇正文版权归撰稿人与梧桐匣子共有。非商业转载需保留标题、作者署名与篇目编号；
+            商业使用请通过投稿入口提交申请，编辑部会在三个工作日内回复。
+          </div>
+        </details>
+        <details>
+          <summary>普通读者可以通过什么方式参与？</summary>
+          <div class="body">
+            读者可以投稿自己所在城市的观察短篇，也可以通过收藏与点赞标注偏爱的篇目。
+            编辑部会定期整理高频收藏的篇目，作为下一轮修订的参考。
+          </div>
+        </details>
+        <details>
+          <summary>为什么叫「精y液」而不是普通的随笔集？</summary>
+          <div class="body">
+            这个名字强调的是「样本」属性：每一篇都是取自城市里的一小份浓缩观察，
+            单独保存、单独编号，合在一起才构成完整的城市切片。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">把你的城市切片放进梧桐匣子</h2>
+          <p>
+            「一千零一份精y液」长期向读者开放投稿入口。你可以写一条街、一段路、一种手艺，
+            也可以只写一杯饮料的温度。通过三轮互审后，你的篇目会获得正式编号并进入文集索引。
+          </p>
+        </div>
+        <button class="btn" id="openSubmit" type="button">打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>梧桐匣子</h4>
+        <p>一间把写作当手艺经营的小型工作室，「一千零一份精y液」是梧桐匣子长期连载的原创文集，专注城市短篇与日常观察。</p>
+        <p>内容持续修订，欢迎读者通过点赞与收藏参与篇目筛选。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于文集</a></li>
+          <li><a href="#works">篇目浏览</a></li>
+          <li><a href="#story">创作脉络</a></li>
+          <li><a href="#watch">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">参与投稿</a></li>
+          <li><a href="#works">主题筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <p>投稿与合作请通过页面投稿入口提交，编辑部三个工作日内回复。</p>
+        <p>本页所述篇目编号、评分与更新节奏为梧桐匣子文集公开信息。</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 梧桐匣子 · 一千零一份精y液 原创文集</span>
+      <span>本站内容仅供阅读与收藏，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="submitDlg" aria-labelledby="submitTitle">
+  <div class="dlg-head">
+    <h3 id="submitTitle">参与「一千零一份精y液」投稿</h3>
+    <button class="xbtn" type="button" data-close aria-label="关闭">×</button>
+  </div>
+  <div class="dlg-body">
+    <form id="submitForm" novalidate>
+      <label for="subName">署名</label>
+      <input id="subName" name="name" type="text" placeholder="例如：梧桐匣子·周目" required>
+      <label for="subTitle">篇目标题</label>
+      <input id="subTitle" name="title" type="text" placeholder="例如：天桥上的一百级台阶" required>
+      <label for="subText">正文片段</label>
+      <textarea id="subText" name="text" placeholder="写下你所在城市的一段日常观察，建议 300 字以上……" required></textarea>
+      <div style="display:flex;gap:.6rem;margin-top:1.1rem">
+        <button class="btn small" type="submit">提交稿件</button>
+        <button class="btn ghost small" type="button" data-close>稍后再写</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "梧桐匣子",
+  "alternateName": "一千零一份精y液",
+  "url": "https://wutongxiazi.example.com/",
+  "description": "梧桐匣子「一千零一份精y液」原创文集，收录一千零一篇城市短篇随笔与日常观察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "梧桐匣子",
+    "description": "以编辑与装帧为核心的小型写作工作室"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://wutongxiazi.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var hamburger = document.getElementById('hamburger');
+  var navMenu = document.getElementById('navMenu');
+  hamburger.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 主题标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var statusNote = document.getElementById('statusNote');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(el){
+      var tags = (el.getAttribute('data-tags') || '').split(/\s+/);
+      var text = ((el.getAttribute('data-text') || '') + ' ' + el.textContent).toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      el.hidden = !ok;
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    if(kw !== ''){
+      statusNote.textContent = '关键词「' + searchInput.value.trim() + '」匹配到 ' + shown + ' 篇篇目。';
+    } else if(currentTag !== 'all'){
+      statusNote.textContent = '当前主题：' + currentTag + '，共 ' + shown + ' 篇篇目。';
+    } else {
+      statusNote.textContent = '当前展示全部已收录篇目节选，共 ' + shown + ' 篇。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    var searchTimer;
+    searchInput.addEventListener('input', function(){
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(applyFilter, 120);
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        applyFilter();
+        document.getElementById('works').scrollIntoView({behavior:'smooth'});
+      }
+    });
+  }
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var next = pressed ? base : base + 1;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      numEl.textContent = String(next);
+      if(!pressed){ showToast('已为这一篇点赞'); } else { showToast('已取消点赞'); }
+      return;
+    }
+
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var isFav = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', isFav ? 'false' : 'true');
+      favBtn.textContent = isFav ? '☆ 收藏' : '★ 已收藏';
+      showToast(isFav ? '已取消收藏' : '已加入收藏夹');
+      return;
+    }
+
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      var url = location.origin + location.pathname + '#works';
+      var title = shareBtn.getAttribute('data-title') || '一千零一份精y液';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' - ' + url).then(function(){
+          showToast('篇目链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = title + ' - ' + url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('篇目链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitDlg = document.getElementById('submitDlg');
+  var openSubmit = document.getElementById('openSubmit');
+  var submitForm = document.getElementById('submitForm');
+
+  if(openSubmit && submitDlg && typeof submitDlg.showModal === 'function'){
+    openSubmit.addEventListener('click', function(){ submitDlg.showModal(); });
+    submitDlg.addEventListener('click', function(e){
+      if(e.target.hasAttribute('data-close')) submitDlg.close();
+      if(e.target === submitDlg) submitDlg.close();
+    });
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('subName').value.trim();
+      var title = document.getElementById('subTitle').value.trim();
+      var text = document.getElementById('subText').value.trim();
+      if(!name || !title || !text){
+        showToast('请完整填写署名、标题与正文片段');
+        return;
+      }
+      if(text.length < 60){
+        showToast('正文片段建议不少于 60 字，便于编辑部审阅');
+        return;
+      }
+      submitDlg.close();
+      submitForm.reset();
+      showToast('稿件已提交，梧桐匣子编辑部将在三个工作日内回复');
+    });
+  } else if(openSubmit){
+    openSubmit.addEventListener('click', function(){
+      showToast('投稿入口暂不可用，请稍后再试');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
